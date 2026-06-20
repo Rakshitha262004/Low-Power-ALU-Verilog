@@ -249,18 +249,10 @@ further in `docs/project_report.md`.
 
 ---
 
-## 📸 Screenshots / Proof Checklist
-
-- [x] RTL code
-- [x] Testbench code
-- [x] Simulation console log (PASS/FAIL)
-- [x] Full waveform view
-- [x] Zoomed waveform — ADD operation with flags
-- [x] Zoomed waveform — `enable = 0` forcing output to 0
-- [x] Yosys synthesis report (gate-level utilization)
-- [ ] Vivado FPGA-specific utilization report (optional)
-- [ ] Vivado power report (optional)
-- [ ] FPGA LED output (only if hardware available)
+## 📸 Screenshots 
+![waveform](images/1.png)
+![sim_log](images/2.png)
+![sim_log](images/3.png)
 
 ---
 
@@ -287,5 +279,5 @@ further in `docs/project_report.md`.
 ## 👤 Author
 
 **Rakshitha A S**
-B.E. Cybersecurity, ACS College of Engineering, Bengaluru (VTU)
+B.E. Cybersecurity, 
 GitHub: [Rakshitha262004](https://github.com/Rakshitha262004)
