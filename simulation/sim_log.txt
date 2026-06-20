@@ -1,0 +1,24 @@
+[2026-06-20 15:22:34 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+testbench.sv:7: warning: timescale for low_power_alu inherited from another file.
+design.sv:6: ...: The inherited timescale is here.
+VCD info: dumpfile alu_waveform.vcd opened for output.
+===== Starting Low-Power ALU Testbench =====
+PASS: opcode=0000 A= 15 B= 10 en=1 -> result= 25 (Z=0 C=0 V=0 N=0)
+PASS: opcode=0001 A= 20 B=  5 en=1 -> result= 15 (Z=0 C=0 V=0 N=0)
+PASS: opcode=0010 A=204 B=170 en=1 -> result=136 (Z=0 C=0 V=0 N=1)
+PASS: opcode=0011 A=204 B=170 en=1 -> result=238 (Z=0 C=0 V=0 N=1)
+PASS: opcode=0100 A=204 B=170 en=1 -> result=102 (Z=0 C=0 V=0 N=0)
+PASS: opcode=0101 A= 15 B=  0 en=1 -> result=240 (Z=0 C=0 V=0 N=1)
+PASS: opcode=0110 A=  3 B=  0 en=1 -> result=  6 (Z=0 C=0 V=0 N=0)
+PASS: opcode=0111 A=  3 B=  0 en=1 -> result=  1 (Z=0 C=1 V=0 N=0)
+PASS: opcode=1000 A= 99 B=  0 en=1 -> result=100 (Z=0 C=0 V=0 N=0)
+PASS: opcode=1001 A= 99 B=  0 en=1 -> result= 98 (Z=0 C=0 V=0 N=0)
+INFO: opcode=1010 A= 10 B= 10 en=1 -> result=  0 (Z=1 C=0 V=0 N=0)
+PASS: opcode=0001 A=  5 B=  5 en=1 -> result=  0 (Z=1 C=0 V=0 N=0)
+PASS: opcode=0000 A=255 B=  1 en=1 -> result=  0 (Z=1 C=1 V=0 N=0)
+PASS: opcode=0000 A=127 B=  1 en=1 -> result=128 (Z=0 C=0 V=1 N=1)
+PASS: opcode=0001 A=  0 B=  1 en=1 -> result=255 (Z=0 C=1 V=0 N=1)
+PASS: opcode=0000 A= 50 B= 20 en=0 -> result=  0 (Z=1 C=0 V=0 N=0)
+===== Testbench Complete =====
+PASS = 15, FAIL = 0
+design.sv:111: $finish called at 170000 (1ps)
